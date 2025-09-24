@@ -1,0 +1,332 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #141414;  
+    color: #fff;  
+    font-family: 'Arial', sans-serif;
+    background-color: #141414; 
+    background-image: url('cinema.jpg'); 
+    background-size: cover; 
+    background-position: center; 
+    background-attachment: fixed; 
+    }
+    
+header {
+    background-color: #141414;  
+    color: #fff;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #e50914;  
+}
+
+main {
+    padding: 40px 20px;
+}
+
+.logo {
+    width: 40px; 
+    height: auto;
+    margin-right: 10px; 
+    vertical-align: middle; 
+}
+
+nav ul li {
+    display: flex;
+    align-items: center;
+}
+
+.intro {
+    color: lightgray;
+    text-align: center;
+    padding: 60px 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    height: 300px; 
+}
+
+.intro h1 {
+    font-size: 48px;
+    color: #ffffff;  
+}
+
+.intro p {
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-weight: 300;
+}
+
+.cta-button {
+    background-color: #e50914;  
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #b20710;  
+}
+
+.rooms {
+    margin-bottom: 40px;
+}
+
+.rooms h2 {
+    font-size: 28px;
+    color: #ffffff;  
+    text-align: center;
+    margin-bottom: 20px;
+}
+.room-item img {
+    width: 100%; 
+    height: 300x; 
+    object-fit: cover; 
+    border-radius: 5px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+}
+
+.room-item {
+    background-color: rgba(0, 0, 0, 0.1);  
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    transition: transform 0.3s;
+    width: 50%;
+    margin: 1.5% auto;
+    cursor: pointer;
+}
+
+.room-item:hover {
+    transform: translateY(-5px);
+}
+
+.room-info {
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.6);  
+}
+
+.room-info h3 {
+    color: #fff;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.room-info p {
+    color: #ccc;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.latest-movies {
+    margin: 40px 0;
+    text-align: center;
+}
+
+.latest-movies h2 {
+    font-size: 32px;
+    color: #ffffff;
+    margin-bottom: 30px;
+}
+
+.movie-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.movie-item {
+    width: 180px;
+    text-align: center;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #222;
+    transition: transform 0.3s ease;
+}
+
+.movie-item:hover {
+    transform: scale(1.05);
+}
+
+.movie-item img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.movie-item p {
+    color: #fff;
+    font-size: 14px;
+    margin-top: 10px;
+    padding: 0 5px;
+}
+
+.modal {
+    display: none; 
+    position: fixed;
+    z-index: 1; 
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    background-color: rgba(0, 0, 0, 0.6); 
+    overflow: auto; 
+    padding-top: 100px; 
+}
+
+.modal-content {
+    background-color: #fff;
+    margin: 5% auto; 
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%; 
+    max-width: 500px; 
+    color: #333;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    position: relative;
+}
+
+.modal-content h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.modal-content p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.modal-content form {
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-content input {
+    padding: 10px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.modal-content button {
+    padding: 12px 20px;
+    font-size: 16px;
+    background-color: #e50914;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.modal-content button:hover {
+    background-color: #b20710;
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 36px;
+    color: #aaa;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.close:hover {
+    color: #e50914;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input[type="number"] {
+    padding: 10px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #e50914;
+    color: white;
+    padding: 12px;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #b20710;
+}
+
+footer {
+    background-color: #141414; 
+    color: #fff;
+    padding: 20px 40px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+footer .contact {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+footer .fa {
+    color: #fff;
+    font-size: 24px;
+    transition: color 0.3s;
+}
+
+footer .fa:hover {
+    color: #e50914;
+}

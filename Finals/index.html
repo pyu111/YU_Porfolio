@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flicks Cinema</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <img src="flogo.png" alt="Flicks Cinema Logo" class="logo">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="bookings.html">Bookings</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>  
+    </header>
+
+    <main>
+        <section class="intro" id="home">
+            <h1>Welcome to Flicks Cinema</h1>
+            <p>Rent a room and enjoy streaming services, games, and karaoke in a fun and vibrant environment!</p>
+            <a href="#rooms" class="cta-button">Book Your Room</a>
+        </section>
+
+        <section class="rooms" id="rooms">
+            <h2>Available Rooms</h2>
+            <div class="room-item" onclick="showRoomInfo(1)">
+                <img src="room1.jpg" alt="Room 1">
+                <div class="room-info">
+                    <h3>Room 1</h3>
+                    <p>Rent our fully-equipped rooms for an unforgettable experience with movies, karaoke, and games, perfect for any gathering!
+                            (Good for 1-3 pax)
+                    </p>
+                </div>
+            </div>
+
+            <div class="room-item" onclick="showRoomInfo(2)">
+                <img src="room2.jpg" alt="Room 2">
+                <div class="room-info">
+                    <h3>Room 2</h3>
+                    <p>Rent one of our spacious rooms for a fun-filled experience with movies, karaoke, and games, ideal for any occasion!
+                            (Good for 3-4 pax)
+                    </p>
+                </div>
+            </div>
+
+            <div class="room-item" onclick="showRoomInfo(3)">
+                <img src="room3.jpg" alt="Room 3">
+                <div class="room-info">
+                    <h3>Room 3</h3>
+                    <p>Book one of our roomy spaces for an exciting experience with movies, karaoke, and games, perfect for any event!
+                            (Good for 6-7 pax)
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="latest-movies" id="movies">
+            <h2>Now Showing</h2>
+            <div class="movie-gallery">
+                <div class="movie-item">
+                    <img src="1stmovie.jpg" alt="Movie 1">
+                    <p>Hello, Love Goodbye</p>
+                </div>
+                <div class="movie-item">
+                    <img src="2nd movie.jpg" alt="Movie 2">
+                    <p>Un/Happy for You</p>
+                </div>
+                <div class="movie-item">
+                    <img src="3rd movie.jpg" alt="Movie 3">
+                    <p>How to Make Millions Before Grandma Dies</p>  
+                </div>
+                <div class="movie-item">
+                    <img src="4th movie.jpg" alt="Movie 4">
+                    <p>Godzilla x Kong: The New Empire</p>  
+                </div>
+                <div class="movie-item">
+                    <img src="5thmovie.jfif" alt="Movie 5">
+                    <p>House of the Dragon</p>  
+                </div>
+                <div class="movie-item">
+                    <img src="6thmovie.jpeg" alt="Movie 6">
+                    <p>Rewind</p>  
+                </div>
+            </div>
+        </section>
+       
+     <div id="roomModal" class="modal">
+         <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modalRoomTitle">Room Info</h2>
+            <form id="bookingForm">
+                <input type="hidden" id="roomName" name="roomName">
+        
+                 <div id="rateDetails">
+                  
+                 </div>
+        
+                 <label for="userName">Name:</label>
+                <input type="text" id="userName" name="userName" required>
+        
+                <label for="bookingDate">Date:</label>
+                <input type="date" id="bookingDate" name="bookingDate" required>
+        
+                <label for="bookingTime">Available Time Slots:</label>
+                <select id="bookingTime" name="bookingTime" required>
+                 </select>
+        
+                <label for="serviceType">Service:</label>
+                <select id="serviceType" name="serviceType" required>
+                    <option value="movie">Movie</option>
+                    <option value="karaoke">Karaoke</option>
+                    <option value="gaming">Gaming</option>
+                  </select>
+        
+                 <button type="submit" class="cta-button">Confirm Booking</button>
+              </form>
+          </div>
+       </div>
+
+    <footer id="contact">
+        <p>Flicks Cinema | Address: La Purisima St. 2nd Floor</p>
+        <div class="contact">
+            <p>Phone: 0917 723 0890</p>
+            <a href="https://www.facebook.com/search/top?q=flicks%20cinema" class="fa fa-facebook"></a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
